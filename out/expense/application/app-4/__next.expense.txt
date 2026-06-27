@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[39756,["/finance-platform/_next/static/chunks/05uv2~~z7prla.js","/finance-platform/_next/static/chunks/0ocw34-n23ssx.js","/finance-platform/_next/static/chunks/08bpfqj229x1m.js","/finance-platform/_next/static/chunks/1883j5yj3tb3w.js","/finance-platform/_next/static/chunks/0s0nc3x2vg4gl.js","/finance-platform/_next/static/chunks/0d3shmwh5_nmn.js"],"default"]
+3:I[37457,["/finance-platform/_next/static/chunks/05uv2~~z7prla.js","/finance-platform/_next/static/chunks/0ocw34-n23ssx.js","/finance-platform/_next/static/chunks/08bpfqj229x1m.js","/finance-platform/_next/static/chunks/1883j5yj3tb3w.js","/finance-platform/_next/static/chunks/0s0nc3x2vg4gl.js","/finance-platform/_next/static/chunks/0d3shmwh5_nmn.js"],"default"]
+4:[]
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"Jp_33VNpfPwaW4XordG3B"}

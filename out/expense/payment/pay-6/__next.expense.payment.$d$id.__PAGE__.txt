@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[34153,["/finance-platform/_next/static/chunks/05uv2~~z7prla.js","/finance-platform/_next/static/chunks/0ocw34-n23ssx.js","/finance-platform/_next/static/chunks/08bpfqj229x1m.js","/finance-platform/_next/static/chunks/1883j5yj3tb3w.js","/finance-platform/_next/static/chunks/0s0nc3x2vg4gl.js","/finance-platform/_next/static/chunks/0d3shmwh5_nmn.js","/finance-platform/_next/static/chunks/00fvvy9_cgz8b.js","/finance-platform/_next/static/chunks/133av5o1riabt.js"],"default"]
+4:I[97367,["/finance-platform/_next/static/chunks/05uv2~~z7prla.js","/finance-platform/_next/static/chunks/0ocw34-n23ssx.js","/finance-platform/_next/static/chunks/08bpfqj229x1m.js","/finance-platform/_next/static/chunks/1883j5yj3tb3w.js","/finance-platform/_next/static/chunks/0s0nc3x2vg4gl.js","/finance-platform/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"params":"$@3"}],[["$","script","script-0",{"src":"/finance-platform/_next/static/chunks/00fvvy9_cgz8b.js","async":true}],["$","script","script-1",{"src":"/finance-platform/_next/static/chunks/133av5o1riabt.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Jp_33VNpfPwaW4XordG3B"}
+3:{"id":"pay-6"}
+6:null
